@@ -37,7 +37,7 @@
   <!-- Vue.js -->
   <a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/vuejs/vuejs-icon.svg" alt="Vue.js" width="40" height="40" title="Vue.js" /></a>
   <!-- React -->
-  <a href="https://react.dev" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1150px-React-icon.svg.png" alt="React.js" width="40" height="40" title="React.js" /></a>
+  <a href="https://react.dev" target="_blank"><img src="https://www.devtopics.com/wp-content/uploads/2023/01/React-icon.svg_.png" alt="React.js" width="40" height="40" title="React.js" /></a>
   <!-- Next -->
   <a href="https://nextjs.org" target="_blank"><img src="https://www.drupal.org/files/project-images/nextjs-icon-dark-background.png" alt="Next.js" width="40" height="40" title="Next.js" /></a>
   <!-- HeroUI -->
