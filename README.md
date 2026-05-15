@@ -85,7 +85,7 @@
   <!-- Bash -->
   <a href="https://es.wikipedia.org/wiki/Bash" target="_blank" rel="noreferrer"> <img src="https://portfolio-jesdev12us-projects.vercel.app/img/bash.png" alt="Bash" width="40" height="40" title="Bash"/></a>
   <!-- Docker -->
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Docker-svgrepo-com.svg/2048px-Docker-svgrepo-com.svg.png" alt="docker" width="40" height="40" title="Docker"/></a>
+  <a href="https://www.docker.com" target="_blank" rel="noreferrer"> <img src="https://www.sismonda.com.ar/wp-content/uploads/2020/09/Moby-logo.png" alt="docker" width="50" height="40" title="Docker"/></a>
 </p>
 
 ## <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="30" height="30" title="Linux"/> </a> My favorite Linux Distros
@@ -100,5 +100,5 @@
   <!-- Blackarch -->
   <a href="https://blackarch.org" target="_blank" rel="noreferrer"> <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigtWnrH8c2C6tjjwFLP1RG0RS-TIz7ZwKZuEq4pgLL0KzMIdoRbDKKzSFY8HA-6WF2q3vwwC6E2FzqoSQVrLSUIFz49jQTDxuGcMdn4P0DL8ord1BXgXRapLbg7a8kIiayJWl_FnRUynlf/s1600/blackarchlinux.png" alt="blackarch" width="50" height="50" title="Blackarch"/></a>
   <!-- Kali Linux -->
-  <a href="https://www.kali.org" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Kali-dragon-icon.svg/1200px-Kali-dragon-icon.svg.png" alt="kali" width="50" height="50" title="Kali Linux"/></a>
+  <a href="https://www.kali.org" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Kali-dragon-icon.svg/1280px-Kali-dragon-icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="kali" width="50" height="50" title="Kali Linux"/></a>
 </p>
