@@ -92,7 +92,7 @@
   <!-- Linux -->
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40" title="Linux"/></a>
   <!-- Bash -->
-  <a href="https://es.wikipedia.org/wiki/Bash" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash" width="40" height="40" title="Bash"/></a>
+  <a href="https://es.wikipedia.org/wiki/Bash" target="_blank" rel="noreferrer"> <img src="assets/bash.png" alt="Bash" width="40" height="40" title="Bash"/></a>
   <!-- Docker -->
   <a href="https://www.docker.com" target="_blank" rel="noreferrer"> <img src="https://www.sismonda.com.ar/wp-content/uploads/2020/09/Moby-logo.png" alt="docker" width="50" height="40" title="Docker"/></a>
 </p>
